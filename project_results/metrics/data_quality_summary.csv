@@ -1,0 +1,2 @@
+total_images,corrupt_images,conflicting_hashes,conflicting_images_removed,duplicates_removed,usable_images,negative_images,positive_images,spark_workers,spark_partitions,processing_seconds
+40000,0,0,0,1598,38402,18718,19684,8,32,69.95597124099731

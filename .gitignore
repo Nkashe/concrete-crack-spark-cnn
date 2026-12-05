@@ -1,0 +1,39 @@
+﻿# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Large datasets
+concrete_images/
+Concrete Crack Images for Classification/
+data/raw/
+data/processed/
+
+# Temporary files and caches
+temp/
+cache/
+.sparkStaging/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Local environment and credentials
+.env
+.env.*
+setup_env.ps1
+
+# Large archives
+*.zip
+*.rar
+*.7z
+
+# Duplicate project folder
+/concrete-crack-spark-cnn/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Operating system files
+Thumbs.db
+.DS_Store

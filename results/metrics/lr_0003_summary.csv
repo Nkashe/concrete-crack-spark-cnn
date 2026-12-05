@@ -1,0 +1,2 @@
+name,epochs,batch_size,lr,dropout,weight_decay,workers,patience,seed,best_epoch,parameters,val_loss,val_accuracy,val_precision,val_recall,val_f1,val_roc_auc
+lr_0003,3,32,0.0003,0.4,0.0001,4,3,42,3,102017,0.018111114370791864,0.9958333333333333,0.9949290060851927,0.9969512195121951,0.9959390862944163,0.9993414938155794
